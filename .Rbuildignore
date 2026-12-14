@@ -21,3 +21,4 @@
 ^vignettes/.*_cache$
 ^vignettes/.*\.html$
 ^ROADMAP_MacroFilters\.md$
+^TAREA_citation_articulo\.md$
