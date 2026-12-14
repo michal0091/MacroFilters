@@ -121,7 +121,7 @@ hp
 #>    Observations : 100
 #>    Parameters   : lambda = 1600, freq = 4
 #>    Cycle range  : [-7.738, 9.143]  sd = 3.897
-#>    Compute time : 0.002 s
+#>    Compute time : 0.001 s
 ```
 
 The smoothing parameter $`\lambda`$ is auto-selected from the series
@@ -204,7 +204,7 @@ bhp
 #>    Observations : 100
 #>    Parameters   : lambda = 1600, iterations = 47, stopping_rule = bic, freq = 4
 #>    Cycle range  : [-5.487, 4.068]  sd = 1.857
-#>    Compute time : 0.002 s
+#>    Compute time : 0.001 s
 ```
 
 Internally, **MacroFilters** precomputes the sparse penalty matrix
@@ -341,7 +341,7 @@ mbh_res
 #>    Observations : 105
 #>    Parameters   : knots = 52, d = 0.01463, mstop = 500, mstop_initial = 500, nu = 0.1, df = 4, select_mstop = FALSE, freq = 4
 #>    Cycle range  : [-0.2231, 0.03137]  sd = 0.02963
-#>    Compute time : 0.080 s
+#>    Compute time : 0.058 s
 ```
 
 ![](introduction_files/figure-html/mbh-plot-1.png)
@@ -378,7 +378,7 @@ mbh_res
 #>    Observations : 105
 #>    Parameters   : knots = 52, d = 0.01463, mstop = 500, mstop_initial = 500, nu = 0.1, df = 4, select_mstop = FALSE, freq = 4
 #>    Cycle range  : [-0.2231, 0.03137]  sd = 0.02963
-#>    Compute time : 0.080 s
+#>    Compute time : 0.058 s
 ```
 
 The `print` method shows the method, the number of observations, the key
@@ -416,7 +416,7 @@ str(mbh_res$meta)
 #>  $ select_mstop  : logi FALSE
 #>  $ boundary.knots: NULL
 #>  $ freq          : num 4
-#>  $ compute_time  : num 0.08
+#>  $ compute_time  : num 0.058
 #>  $ na_lead       : int 0
 #>  $ ts_class      : chr "ts"
 #>  $ tsp           : num [1:3] 2000 2026 4

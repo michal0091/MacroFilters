@@ -2,6 +2,8 @@
 
 ## MacroFilters 0.2.2
 
+CRAN release: 2026-11-24
+
 ### Bug fixes
 
 - `xts` and `zoo` inputs now get the same defaults as the equivalent
